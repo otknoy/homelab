@@ -18,7 +18,7 @@ spec:
         - name: ghcr-pull
       containers:
         - name: image-crawler
-          image: ghcr.io/otknoy/xxx_image_scraper:20261228143101
+          image: ghcr.io/otknoy/xxx_image_scraper:20261229194506
           args:
             - -o
             - /data
